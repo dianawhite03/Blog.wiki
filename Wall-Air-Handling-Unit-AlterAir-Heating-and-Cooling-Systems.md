@@ -42,4 +42,4 @@ Regular inspection and cleaning of air pipes also check them against rats or oth
 
 This is another important benefit associated with regular cleaning of ventilating, heating and air-conditioning systems. The process improves airflow and thus lowers the utility costs.
 
-**For more please visit here:** [комнатные приточно-вытяжные установки](https://alterair.ua/ustanovki-s-re...peratziey-tepla/)
+**For more please visit here:** [комнатные приточно-вытяжные установки](https://alterair.ua/ustanovki-s-rekuperaciej-tepla/nastennye-ustanovki-s-rekuperatziey-tepla/)
